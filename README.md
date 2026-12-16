@@ -15,17 +15,6 @@ I am a passionate statistician with a strong foundation in **mathematics**, **st
 - 📚 **Research Interests**: <br>
   I am deeply interested in the theoretical and practical aspects of **Bayesian statistics**, **nonparametric methods**, **statistical machine learning** and **network analysis**.
 
-## 🛠️ My Projects
-On GitHub, I share projects in:
-- Data analysis
-- Machine learning
-- Statistical modeling
-
-
-## 🤔 I’m looking for...
-- Exploring innovative research ideas in **Bayesian statistics**.
-- Building collaborations within the **statistics** and **data science** communities.
-
 ## 📫 How to reach me:
 - 📧 Email: [iosif.pintirishis@phd.unibocconi.it](mailto:iosif.pintirishis@phd.unibocconi.it)
 - 💼 LinkedIn: [Iosif Pintirishis](https://www.linkedin.com/in/iosif-pintirishis-a69387244/)
